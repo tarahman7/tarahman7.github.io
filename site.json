@@ -1,7 +1,10 @@
 {
-  "developerName": "Your Name",
-  "email": "your-email@gmail.com",
+  "developerName": "TAR Labs",
+  "email": "YOUR_DEVELOPER_EMAIL@gmail.com",
   "apps": [
-    { "name": "Color Sort Mania", "playUrl": "" }
+    {
+      "name": "Sheru Bhai Call",
+      "playUrl": ""
+    }
   ]
 }
